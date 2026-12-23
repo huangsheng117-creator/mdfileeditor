@@ -1,0 +1,16 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.dev
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# 任意层级的构建产物与本地工具目录
+build/
+.screenshots
+.vscode
