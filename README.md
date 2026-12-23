@@ -4,8 +4,9 @@ Android 端 Markdown 文件查看与编辑应用。支持文件管理、语法�
 
 ## 下载安装
 
-- 最新版本：[GitHub Releases](https://github.com/huangsheng117-creator/mdfileeditor/releases/latest)（下载 `md-file-editor.apk`，Android 7.0+）
-- 需在系统设置中允许安装未知来源应用
+- **GitHub**：[Releases](https://github.com/huangsheng117-creator/mdfileeditor/releases/latest) · [直接下载 md-file-editor.apk](https://github.com/huangsheng117-creator/mdfileeditor/releases/download/v1.0.0/md-file-editor.apk)
+- **Gitee 镜像**：[发行版](https://gitee.com/hs117/mdfileeditor/releases/tag/v1.0.0) · [直接下载 md-file-editor.apk](https://gitee.com/hs117/mdfileeditor/releases/download/v1.0.0/md-file-editor.apk)
+- 要求 Android 7.0+，需在系统设置中允许安装未知来源应用
 
 ## 功能特性
 
