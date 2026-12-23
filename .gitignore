@@ -14,3 +14,7 @@ local.properties
 build/
 .screenshots
 .vscode
+
+# 发布签名（绝不提交）
+keystore/
+keystore.properties

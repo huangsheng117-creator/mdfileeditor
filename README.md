@@ -2,6 +2,11 @@
 
 Android 端 Markdown 文件查看与编辑应用。支持文件管理、语法高亮编辑、实时预览、导出分享，并注册为系统 `.md` 文件的打开方式。
 
+## 下载安装
+
+- 最新版本：[GitHub Releases](https://github.com/huangsheng117-creator/mdfileeditor/releases/latest)（下载 `md-file-editor.apk`，Android 7.0+）
+- 需在系统设置中允许安装未知来源应用
+
 ## 功能特性
 
 ### 文件管理
